@@ -13,6 +13,7 @@ Ce qui suit est valable pour **TinyMCE 3.x**.
 On suppose que le dossier d’installation de **TinyMCE** se trouve dans le dossier `templates/` de wanewsletter.
 Ajoutez le bloc de code suivant en tête du fichier `templates/admin/send_body.tpl`.
 
+```javascript
 	<script src="../templates/tinymce/jscripts/tiny_mce/tiny_mce.js"></script>
 	<script>
 	<!--
@@ -55,6 +56,7 @@ Ajoutez le bloc de code suivant en tête du fichier `templates/admin/send_body.t
 	};
 	//-->
 	</script>
+```
 
 Modifiez si nécessaire l’attribut `src` de la balise `script` si **TinyMCE** se trouve ailleurs dans votre arborescence web.
 
@@ -67,6 +69,7 @@ Avec FCKEditor/CKEditor
 
 Le code suivant a été testé avec succès avec **CKEditor 3.4.x** :
 
+```javascript
 	<script src="../templates/ckeditor/ckeditor.js"></script>
 	<script>
 	<!--
@@ -78,6 +81,7 @@ Le code suivant a été testé avec succès avec **CKEditor 3.4.x** :
 	<style>
 	div#textarea2 div.bottom { display: none; }
 	</style>
+```
 
 Là aussi, modifiez l’attribut `src` de la balise `script` selon l’emplacement de **CKEditor** dans votre arborescence web.
 
