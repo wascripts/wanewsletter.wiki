@@ -3,7 +3,7 @@ Ajouter un éditeur Wysiwyg
 
 **Attention** : Ce tutorial n'est plus à jour, en ce sens que TinyMCE et CKEditor ont pu depuis évolué de telle sorte que la méthode d'intégration proposée ici ne soit plus fonctionnelle. Une réactualisation devrait avoir lieu prochainement.
 
-Intégrer un éditeur Wysiwyg à la page d’envoi de Wanewsletter pour faciliter la rédaction de lettres au format HTML.
+Ce tutorial concerne Wanewsletter 2.3.x. TinyMCE est intégré nativement à Wanewsletter 3.
 
 Avec TinyMCE
 ------------
